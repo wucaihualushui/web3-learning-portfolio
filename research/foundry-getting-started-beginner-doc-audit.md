@@ -284,15 +284,15 @@ AI 参与了观察项整理、英文初始措辞、中文对照和证据边界�
 
 **Author:** 李罗奥
 
-The local learning repository records hands-on Foundry tests and local Anvil practice. Relevant evidence includes the [first Foundry test record](../学习课题/Web3入门/34.md), [test-output reading](../学习课题/Web3入门/44.md), [failure-boundary practice](../学习课题/Web3入门/47.md), [fuzz-output explanation](../学习课题/Web3入门/58.md), [script and command evidence](../学习课题/Web3入门/98.md), and [local Anvil deployment record](./local-deployment-evidence.md). Those records support the author's position as a learner describing beginner friction; they do not establish senior engineering authority. The exercises were not rerun while preparing this review, so this document does not convert repository records into a fresh test result.
+The local learning repository records hands-on Foundry tests, test-output reading, failure-boundary practice, fuzz-output explanation, script and command evidence, and local Anvil practice. The public portfolio includes a [local Anvil deployment record](../evidence/local-deployment-evidence.md). Those records support the author's position as a learner describing beginner friction; they do not establish senior engineering authority. The exercises were not rerun while preparing this review, so this document does not convert repository records into a fresh test result.
 
-The public Foundry Book pull request [#2038, `docs: document expectCallMinGas`](https://github.com/foundry-rs/book/pull/2038) was rechecked on 2026-08-22. It is merged into `foundry-rs:master`, contains 1 commit changing 3 files (`+51/-5`), and received 2 approving reviews. The [local evidence record](../学习课题/Web3入门/106.md) preserves those facts and the validation boundary. This proves one scoped documentation contribution was accepted. It does **not** mean that Foundry commissioned, reviewed, or endorsed this separate usability sample.
+The public Foundry Book pull request [#2038, `docs: document expectCallMinGas`](https://github.com/foundry-rs/book/pull/2038) was rechecked on 2026-08-22. It is merged into `foundry-rs:master`, contains 1 commit changing 3 files (`+51/-5`), and received 2 approving reviews. This proves one scoped documentation contribution was accepted. It does **not** mean that Foundry commissioned, reviewed, or endorsed this separate usability sample.
 
 For PR #2038, a focused Solidity example, `bun run check:cheatcodes`, formatting checks, and `git diff --check` passed. The complete `bunx vocs build` did **not** pass; the PR record attributes that to a pre-existing Windows `getMdxLayoutImport` error. A focused check is not a complete site build, and this sample makes no complete-build claim.
 
-本地学习仓库记录了作者亲手进行 Foundry 测试和本地 Anvil 练习，相关证据包括[第一次 Foundry 测试](../学习课题/Web3入门/34.md)、[测试输出阅读](../学习课题/Web3入门/44.md)、[失败边界练习](../学习课题/Web3入门/47.md)、[Fuzz 输出解释](../学习课题/Web3入门/58.md)、[脚本与命令证据](../学习课题/Web3入门/98.md)和[本地 Anvil 部署记录](./local-deployment-evidence.md)。这些记录只能支持“学习者能够描述真实新手摩擦”这一定位，不能推导出更高资历。本次审查期间没有重新运行这些练习，因此不能把历史记录写成一次新的测试结果。
+本地学习仓库记录了作者亲手进行 Foundry 测试、测试输出阅读、失败边界练习、Fuzz 输出解释、脚本与命令验证和本地 Anvil 练习。公开作品集保留了[本地 Anvil 部署记录](../evidence/local-deployment-evidence.md)。这些记录只能支持“学习者能够描述真实新手摩擦”这一定位，不能推导出更高资历。本次审查期间没有重新运行这些练习，因此不能把历史记录写成一次新的测试结果。
 
-Foundry Book Pull Request [#2038，`docs: document expectCallMinGas`](https://github.com/foundry-rs/book/pull/2038) 已于 2026-08-22 重新核对：它已合并至 `foundry-rs:master`，包含 1 个 commit、3 个修改文件、`+51/-5`，并收到 2 次批准。对应的[本地证据记录](../学习课题/Web3入门/106.md)保留了这些事实和验证边界。这只能证明 1 次范围明确的文档贡献被接受，不代表 Foundry 委托、审核或背书本样品。
+Foundry Book Pull Request [#2038，`docs: document expectCallMinGas`](https://github.com/foundry-rs/book/pull/2038) 已于 2026-08-22 重新核对：它已合并至 `foundry-rs:master`，包含 1 个 commit、3 个修改文件、`+51/-5`，并收到 2 次批准。这只能证明 1 次范围明确的文档贡献被接受，不代表 Foundry 委托、审核或背书本样品。
 
 PR #2038 的聚焦 Solidity 示例、`bun run check:cheatcodes`、格式检查和 `git diff --check` 通过；完整 `bunx vocs build` 没有通过，记录的原因是修改前已经存在的 Windows `getMdxLayoutImport` 错误。聚焦检查不等于完整站点构建，本样品不声称完整构建通过。
 
